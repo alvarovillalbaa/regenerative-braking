@@ -1,0 +1,11 @@
+{
+  "id": "ME-06",
+  "version": "1.0",
+  "inputs_sha256": {"ME-02.json": "7bc1b372f71fbd0f37e52e7d94f76082b5f7946e3419db35d3011e0793550465"},
+  "evidence": "synthetic computational pilot",
+  "question": "How much recovery survives battery acceptance loss on an equal-speed braking event?",
+  "design": "Compare friction, full blending and a reserve-limited blending rule with common ME-02 road-load histories on a prescribed speed ramp. Vary regeneration acceptance, friction response and one sudden dropout on held-out road spectra. Close energy accounting, separate service failures and thermals.",
+  "primary_metric": "Battery energy, peak friction temperature and unmet wheel work in kJ per corner.",
+  "reference": "https://www.nlr.gov/transportation/fastsim",
+  "scope": "Author-specified scenarios and parameters. Deterministic stress tests, no probabilistic or physical inference. Holdouts are design-excluded cases in the same codebase, not blinded external replications."
+}
